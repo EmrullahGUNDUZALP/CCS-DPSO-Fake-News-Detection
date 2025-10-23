@@ -1,0 +1,15 @@
+pandas
+numpy
+torch
+torchvision
+torchaudio
+scikit-learn
+matplotlib
+seaborn
+tqdm
+gensim
+nltk
+transformers[torch]
+datasets
+wordcloud
+scipy
